@@ -1,0 +1,8 @@
+torch>=2.6,<3
+torchvision>=0.21,<1
+streamlit>=1.49,<2
+numpy>=1.26,<3
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+Pillow>=10,<13
+opencv-python-headless>=4.8,<5
